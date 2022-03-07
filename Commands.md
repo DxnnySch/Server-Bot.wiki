@@ -1,0 +1,1 @@
+There are a lot of commands - some accessible for everyone; some reserved for admins or certain permission holders.
